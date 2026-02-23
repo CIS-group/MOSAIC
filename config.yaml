@@ -1,0 +1,8 @@
+window_size: 10
+init_temp: 13
+cooling_strategy: "linear"
+max_iterations: 10000
+
+input_seq_path: "data/test.txt"
+source_codon_usage_file: "data/codon_usage_9606_human.csv"
+target_codon_usage_file: "data/codon_usage_511145_ecoli.csv"
